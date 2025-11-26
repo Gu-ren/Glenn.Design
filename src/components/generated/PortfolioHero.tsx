@@ -257,15 +257,9 @@ export const PortfolioHero = () => {
           duration: 0.8,
           delay: 0.2
         }} className="text-center mb-16" data-magicpath-id="63" data-magicpath-path="PortfolioHero.tsx">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light leading-relaxed text-white max-w-5xl mx-auto" data-magicpath-id="64" data-magicpath-path="PortfolioHero.tsx">
-              I'm David Matias, I'm a Brand & Webflow Designer,{' '}
-              <br className="hidden md:block" data-magicpath-id="65" data-magicpath-path="PortfolioHero.tsx" />
-              Currently residing in the lush Victoria Street London,{' '}
-              <br className="hidden md:block" data-magicpath-id="66" data-magicpath-path="PortfolioHero.tsx" />
-              Matias operates globally and is ready to take on any{' '}
-              <br className="hidden md:block" data-magicpath-id="67" data-magicpath-path="PortfolioHero.tsx" />
-              design challenge.
-            </h2>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light leading-relaxed text-white max-w-5xl mx-auto" data-magicpath-id="64" data-magicpath-path="PortfolioHero.tsx" style={{
+            fontSize: "28px"
+          }}>I’m Glenn — a Product Designer specializing in elegant, intuitive, and performance-driven digital experiences.Currently based in the Philippines, partnering with visionary founders and global teams.<br /><br />My work blends strategy, aesthetics, and precision to create products that feel effortless to use and impossible to ignore.From early concepts to polished interfaces, I shape digital experiences that elevate brands and move businesses forward.</h2>
           </SortableContainer>
 
           {/* Traits List */}
