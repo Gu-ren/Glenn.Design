@@ -175,7 +175,9 @@ export const PortfolioHero = () => {
             scale: 1.05
           }} whileTap={{
             scale: 0.95
-          }} className="group bg-orange-500 hover:bg-orange-400 text-black px-6 py-3 rounded-full flex items-center gap-3 font-medium transition-all shadow-[0_0_20px_rgba(249,115,22,0.3)] hover:shadow-[0_0_30px_rgba(249,115,22,0.5)]" data-magicpath-id="44" data-magicpath-path="PortfolioHero.tsx">
+          }} className="group bg-orange-500 hover:bg-orange-400 text-black px-6 py-3 rounded-full flex items-center gap-3 font-medium transition-all shadow-[0_0_20px_rgba(249,115,22,0.3)] hover:shadow-[0_0_30px_rgba(249,115,22,0.5)]" data-magicpath-id="44" data-magicpath-path="PortfolioHero.tsx" style={{
+            color: "#ffffff"
+          }}>
               <SortableContainer dndKitId="493fe0b0-807f-4a1c-b5ec-d51fc86c7ecc" containerType="regular" prevTag="div" className="bg-black/10 rounded-full p-1 group-hover:bg-black/20 transition-colors" data-magicpath-id="45" data-magicpath-path="PortfolioHero.tsx">
                 <ArrowRight className="w-4 h-4" data-magicpath-id="46" data-magicpath-path="PortfolioHero.tsx" />
               </SortableContainer>
