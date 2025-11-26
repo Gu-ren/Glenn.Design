@@ -302,9 +302,7 @@ export const PortfolioHero = () => {
           <div className="h-24 w-[1px] bg-gradient-to-b from-transparent to-white/20" aria-hidden="true" data-magicpath-id="44" data-magicpath-path="PortfolioHero.tsx" />
           <a href="tel:+442079460958" className="writing-vertical-rl text-neutral-500 text-xs tracking-widest rotate-180 hover:text-orange-500 transition-colors" style={{
           writingMode: 'vertical-rl'
-        }} data-magicpath-id="45" data-magicpath-path="PortfolioHero.tsx">
-            +44 20 7946 0958
-          </a>
+        }} data-magicpath-id="45" data-magicpath-path="PortfolioHero.tsx">+63 915 132 4807</a>
         </SortableContainer>
       </SortableContainer>
 
