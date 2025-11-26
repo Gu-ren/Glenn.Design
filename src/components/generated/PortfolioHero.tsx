@@ -17,13 +17,13 @@ const BrandCard = ({
 }: {
   name: string;
   isActive?: boolean;
-}) => <SortableContainer dndKitId="ea951d8c-fe6b-4442-95e1-2e83319145a3" containerType="regular" prevTag="div" className={`
+}) => <SortableContainer dndKitId="e05b30de-4fe6-43cb-aa26-0f65a6a91741" containerType="regular" prevTag="div" className={`
       h-32 border border-white/10 flex items-center justify-center relative group overflow-hidden transition-all duration-300
       ${isActive ? 'border-orange-500/50' : 'hover:border-white/20'}
     `} data-magicpath-id="2" data-magicpath-path="PortfolioHero.tsx">
     {isActive && <div className="absolute inset-0 bg-gradient-to-b from-orange-500/20 to-transparent pointer-events-none" data-magicpath-id="3" data-magicpath-path="PortfolioHero.tsx" />}
-    <SortableContainer dndKitId="3f60da4d-1489-433d-bc96-d34ee637076d" containerType="regular" prevTag="div" className="flex items-center gap-2 z-10" data-magicpath-id="4" data-magicpath-path="PortfolioHero.tsx">
-      {isActive && <SortableContainer dndKitId="0bcd105f-2f30-4cad-8cda-cbe59466bb6a" containerType="regular" prevTag="div" className="bg-white text-black p-0.5 rounded-sm" data-magicpath-id="5" data-magicpath-path="PortfolioHero.tsx"><Check className="w-3 h-3" data-magicpath-id="6" data-magicpath-path="PortfolioHero.tsx" /></SortableContainer>}
+    <SortableContainer dndKitId="4fee4d65-e2be-4f72-a745-a8d9511d89f3" containerType="regular" prevTag="div" className="flex items-center gap-2 z-10" data-magicpath-id="4" data-magicpath-path="PortfolioHero.tsx">
+      {isActive && <SortableContainer dndKitId="f937b978-66aa-4e56-929d-07e3f44b36cf" containerType="regular" prevTag="div" className="bg-white text-black p-0.5 rounded-sm" data-magicpath-id="5" data-magicpath-path="PortfolioHero.tsx"><Check className="w-3 h-3" data-magicpath-id="6" data-magicpath-path="PortfolioHero.tsx" /></SortableContainer>}
       <span className={`text-2xl font-bold tracking-tight ${isActive ? 'text-white' : 'text-neutral-500 group-hover:text-neutral-300'}`} data-magicpath-id="7" data-magicpath-path="PortfolioHero.tsx">
         {name}
       </span>
@@ -35,16 +35,16 @@ export const PortfolioHero = () => {
   const [isHovered, setIsHovered] = useState(false);
 
   // @return
-  return <SortableContainer dndKitId="182b4b05-8136-4551-828e-8ff3b88a3d59" containerType="regular" prevTag="div" className="min-h-screen bg-[#050505] text-white font-sans selection:bg-orange-500 selection:text-white overflow-hidden flex flex-col relative" data-magicpath-id="8" data-magicpath-path="PortfolioHero.tsx">
+  return <SortableContainer dndKitId="b2e686fd-1a23-4101-a854-89e039b51a8e" containerType="regular" prevTag="div" className="min-h-screen bg-[#050505] text-white font-sans selection:bg-orange-500 selection:text-white overflow-hidden flex flex-col relative" data-magicpath-id="8" data-magicpath-path="PortfolioHero.tsx">
       
       {/* Background Gradients */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-red-900/20 blur-[120px] rounded-full pointer-events-none" data-magicpath-id="9" data-magicpath-path="PortfolioHero.tsx" />
       
       {/* Header */}
-      <SortableContainer dndKitId="fa73c987-0748-48f6-a83b-54606805e6d7" containerType="regular" prevTag="header" className="w-full p-8 flex justify-between items-start z-50 relative" data-magicpath-id="10" data-magicpath-path="PortfolioHero.tsx">
-        <SortableContainer dndKitId="84fa4a55-214a-4c28-8abf-e737950f8b15" containerType="regular" prevTag="div" className="flex flex-col gap-8" data-magicpath-id="11" data-magicpath-path="PortfolioHero.tsx">
+      <SortableContainer dndKitId="ce617be4-dc66-41ab-a108-fa76f56bde27" containerType="regular" prevTag="header" className="w-full p-8 flex justify-between items-start z-50 relative" data-magicpath-id="10" data-magicpath-path="PortfolioHero.tsx">
+        <SortableContainer dndKitId="63aa3b18-e4c3-49c1-a552-79235c4f2276" containerType="regular" prevTag="div" className="flex flex-col gap-8" data-magicpath-id="11" data-magicpath-path="PortfolioHero.tsx">
           {/* Logo Pill */}
-          <SortableContainer dndKitId="198a1081-a280-4549-899c-7eebf3f06411" containerType="regular" prevTag="motion.div" initial={{
+          <SortableContainer dndKitId="cdd3d85c-dfee-4d44-9793-b7b78b9c4fa1" containerType="regular" prevTag="motion.div" initial={{
           opacity: 0,
           y: -20
         }} animate={{
@@ -55,13 +55,13 @@ export const PortfolioHero = () => {
         }} className="flex items-center gap-3 bg-white/10 backdrop-blur-md pl-4 pr-2 py-2 rounded-full w-fit border border-white/5" data-magicpath-id="12" data-magicpath-path="PortfolioHero.tsx">
             <Zap className="w-5 h-5 text-orange-500 fill-orange-500" data-magicpath-id="13" data-magicpath-path="PortfolioHero.tsx" />
             <span className="font-medium text-sm mr-4" data-magicpath-id="14" data-magicpath-path="PortfolioHero.tsx">Logo Ipsum</span>
-            <SortableContainer dndKitId="b51338f7-95c3-44cc-bde0-4d2370b17d8b" containerType="regular" prevTag="button" className="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors" data-magicpath-id="15" data-magicpath-path="PortfolioHero.tsx">
+            <SortableContainer dndKitId="f004ab4e-7a5f-4572-8a58-8f0d5b14ad64" containerType="regular" prevTag="button" className="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors" data-magicpath-id="15" data-magicpath-path="PortfolioHero.tsx">
               <Menu className="w-4 h-4" data-magicpath-id="16" data-magicpath-path="PortfolioHero.tsx" />
             </SortableContainer>
           </SortableContainer>
 
           {/* Available Badge */}
-          <SortableContainer dndKitId="15e038a6-0ddf-4a79-acf1-3ccd39b57cac" containerType="regular" prevTag="motion.div" initial={{
+          <SortableContainer dndKitId="6a4ca5aa-c244-41f0-bd7e-b261c9b803d5" containerType="regular" prevTag="motion.div" initial={{
           opacity: 0,
           x: -20
         }} animate={{
@@ -77,7 +77,7 @@ export const PortfolioHero = () => {
         </SortableContainer>
 
         {/* Vertical Phone Number */}
-        <SortableContainer dndKitId="e0061257-5ef4-4f3b-9952-7862abe17ba5" containerType="regular" prevTag="div" className="hidden lg:flex flex-col items-center gap-4 fixed right-8 top-8 z-50" data-magicpath-id="20" data-magicpath-path="PortfolioHero.tsx">
+        <SortableContainer dndKitId="cdb7d556-4629-4fb4-8fab-9ded64e9bf0a" containerType="regular" prevTag="div" className="hidden lg:flex flex-col items-center gap-4 fixed right-8 top-8 z-50" data-magicpath-id="20" data-magicpath-path="PortfolioHero.tsx">
            <div className="h-24 w-[1px] bg-gradient-to-b from-transparent to-white/20" data-magicpath-id="21" data-magicpath-path="PortfolioHero.tsx" />
            <span className="writing-vertical-rl text-neutral-500 text-xs tracking-widest rotate-180" style={{
           writingMode: 'vertical-rl'
@@ -88,13 +88,13 @@ export const PortfolioHero = () => {
       </SortableContainer>
 
       {/* Main Hero Content */}
-      <SortableContainer dndKitId="f29cd78d-6709-4d1b-90b4-088e9094e4bc" containerType="regular" prevTag="main" className="flex-1 flex flex-col justify-center relative z-10 w-full max-w-[1400px] mx-auto px-6 lg:px-12" data-magicpath-id="23" data-magicpath-path="PortfolioHero.tsx">
+      <SortableContainer dndKitId="9c6c19d7-c834-46be-a1e9-5d7c3bc92852" containerType="regular" prevTag="main" className="flex-1 flex flex-col justify-center relative z-10 w-full max-w-[1400px] mx-auto px-6 lg:px-12" data-magicpath-id="23" data-magicpath-path="PortfolioHero.tsx">
         
-        <SortableContainer dndKitId="ba3132f4-f581-4d57-872b-267689268eee" containerType="regular" prevTag="div" className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center h-full min-h-[600px]" data-magicpath-id="24" data-magicpath-path="PortfolioHero.tsx">
+        <SortableContainer dndKitId="45d3157b-d3fe-4322-be76-4b226b6346d6" containerType="regular" prevTag="div" className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center h-full min-h-[600px]" data-magicpath-id="24" data-magicpath-path="PortfolioHero.tsx">
           
           {/* Left Text */}
-          <SortableContainer dndKitId="548cfff3-1aaa-4247-a0ca-955bfa653b1f" containerType="regular" prevTag="div" className="lg:col-span-3 order-2 lg:order-1 relative z-20" data-magicpath-id="25" data-magicpath-path="PortfolioHero.tsx">
-            <SortableContainer dndKitId="45a95290-edc0-45df-a88b-cfecb0f91371" containerType="regular" prevTag="motion.div" initial={{
+          <SortableContainer dndKitId="d4f995dc-9369-41fa-aabe-8c3dd10c804d" containerType="regular" prevTag="div" className="lg:col-span-3 order-2 lg:order-1 relative z-20" data-magicpath-id="25" data-magicpath-path="PortfolioHero.tsx">
+            <SortableContainer dndKitId="003652f1-16db-47e5-a411-8f85a2dd5d4e" containerType="regular" prevTag="motion.div" initial={{
             opacity: 0,
             y: 20
           }} animate={{
@@ -111,9 +111,9 @@ export const PortfolioHero = () => {
           </SortableContainer>
 
           {/* Center Image */}
-          <SortableContainer dndKitId="7f72c3bd-4670-435d-8ffd-adad0d21cd27" containerType="regular" prevTag="div" className="lg:col-span-6 order-1 lg:order-2 relative flex justify-center items-center h-[500px] lg:h-[700px]" data-magicpath-id="29" data-magicpath-path="PortfolioHero.tsx">
+          <SortableContainer dndKitId="adf2973a-a66f-4872-bf65-f1d60bbae557" containerType="regular" prevTag="div" className="lg:col-span-6 order-1 lg:order-2 relative flex justify-center items-center h-[500px] lg:h-[700px]" data-magicpath-id="29" data-magicpath-path="PortfolioHero.tsx">
             {/* The Person Image */}
-            <SortableContainer dndKitId="c6700ba7-6de4-4e99-966a-8e2fb99fa938" containerType="regular" prevTag="motion.div" initial={{
+            <SortableContainer dndKitId="28ac6ee7-82f2-4dff-bd00-be299690a3b0" containerType="regular" prevTag="motion.div" initial={{
             opacity: 0,
             scale: 0.95
           }} animate={{
@@ -146,19 +146,19 @@ export const PortfolioHero = () => {
           </SortableContainer>
 
           {/* Right CTA */}
-          <SortableContainer dndKitId="cdfa951b-6444-490a-9f72-493a97d10375" containerType="regular" prevTag="div" className="lg:col-span-3 order-3 lg:order-3 flex flex-col items-end gap-12 relative z-20" data-magicpath-id="34" data-magicpath-path="PortfolioHero.tsx">
-            <SortableContainer dndKitId="facc8008-c952-4a98-9c60-94fcecab45d1" containerType="regular" prevTag="motion.button" whileHover={{
+          <SortableContainer dndKitId="52d941d9-0a2d-4350-9df4-3bd5fe4b9a76" containerType="regular" prevTag="div" className="lg:col-span-3 order-3 lg:order-3 flex flex-col items-end gap-12 relative z-20" data-magicpath-id="34" data-magicpath-path="PortfolioHero.tsx">
+            <SortableContainer dndKitId="8b47a753-0e75-4c0c-9e62-b5d7d654bedf" containerType="regular" prevTag="motion.button" whileHover={{
             scale: 1.05
           }} whileTap={{
             scale: 0.95
           }} className="group bg-orange-500 hover:bg-orange-400 text-black px-6 py-3 rounded-full flex items-center gap-3 font-medium transition-all shadow-[0_0_20px_rgba(249,115,22,0.3)] hover:shadow-[0_0_30px_rgba(249,115,22,0.5)]" data-magicpath-id="35" data-magicpath-path="PortfolioHero.tsx">
-              <SortableContainer dndKitId="ba9fac77-41d2-4fdd-800a-440b8c88fc0d" containerType="regular" prevTag="div" className="bg-black/10 rounded-full p-1 group-hover:bg-black/20 transition-colors" data-magicpath-id="36" data-magicpath-path="PortfolioHero.tsx">
+              <SortableContainer dndKitId="f39e10cc-c4d4-4b37-984d-3a688c6d5669" containerType="regular" prevTag="div" className="bg-black/10 rounded-full p-1 group-hover:bg-black/20 transition-colors" data-magicpath-id="36" data-magicpath-path="PortfolioHero.tsx">
                 <ArrowRight className="w-4 h-4" data-magicpath-id="37" data-magicpath-path="PortfolioHero.tsx" />
               </SortableContainer>
               Let's Collaborate
             </SortableContainer>
 
-            <SortableContainer dndKitId="d756bc7d-6c5e-49d5-873f-a6ce32d35664" containerType="regular" prevTag="div" className="flex flex-col gap-4" data-magicpath-id="38" data-magicpath-path="PortfolioHero.tsx">
+            <SortableContainer dndKitId="60887072-34bb-410f-a4c5-62758f261306" containerType="regular" prevTag="div" className="flex flex-col gap-4" data-magicpath-id="38" data-magicpath-path="PortfolioHero.tsx">
               <SocialIcon Icon={Facebook} data-magicpath-id="39" data-magicpath-path="PortfolioHero.tsx" />
               <SocialIcon Icon={Linkedin} data-magicpath-id="40" data-magicpath-path="PortfolioHero.tsx" />
               <SocialIcon Icon={Instagram} data-magicpath-id="41" data-magicpath-path="PortfolioHero.tsx" />
@@ -167,7 +167,7 @@ export const PortfolioHero = () => {
         </SortableContainer>
 
         {/* Bottom Section */}
-        <SortableContainer dndKitId="de084975-c07b-41c0-9180-9d249d5f0348" containerType="regular" prevTag="div" className="w-full pb-12 mt-auto relative z-20" data-magicpath-id="42" data-magicpath-path="PortfolioHero.tsx">
+        <SortableContainer dndKitId="d3c76db1-dcfa-4724-9003-ffbd078df53f" containerType="regular" prevTag="div" className="w-full pb-12 mt-auto relative z-20" data-magicpath-id="42" data-magicpath-path="PortfolioHero.tsx">
           <motion.p data-magicpath-motion-tag="motion.p" initial={{
           opacity: 0
         }} animate={{
@@ -178,7 +178,7 @@ export const PortfolioHero = () => {
             Designing products for leading companies worldwide
           </motion.p>
           
-          <SortableContainer dndKitId="b81295ca-a17c-4fff-b26a-85185475bb20" containerType="regular" prevTag="motion.div" initial={{
+          <SortableContainer dndKitId="c22ee3ed-27d4-402a-ad16-131582abc38a" containerType="regular" prevTag="motion.div" initial={{
           opacity: 0,
           y: 20
         }} animate={{
@@ -197,7 +197,7 @@ export const PortfolioHero = () => {
       </SortableContainer>
 
       {/* Decorative vertical lines */}
-      <SortableContainer dndKitId="124fc96f-3305-4a6e-bf5a-04bef26cf175" containerType="regular" prevTag="div" className="absolute inset-0 pointer-events-none flex justify-center w-full max-w-[1400px] mx-auto opacity-10" data-magicpath-id="49" data-magicpath-path="PortfolioHero.tsx">
+      <SortableContainer dndKitId="663b1154-b977-4dde-ab2b-a74bed773688" containerType="regular" prevTag="div" className="absolute inset-0 pointer-events-none flex justify-center w-full max-w-[1400px] mx-auto opacity-10" data-magicpath-id="49" data-magicpath-path="PortfolioHero.tsx">
         <div className="w-[1px] h-full bg-white/20 hidden md:block absolute left-1/4" data-magicpath-id="50" data-magicpath-path="PortfolioHero.tsx" />
         <div className="w-[1px] h-full bg-white/20 hidden md:block absolute left-3/4" data-magicpath-id="51" data-magicpath-path="PortfolioHero.tsx" />
       </SortableContainer>
