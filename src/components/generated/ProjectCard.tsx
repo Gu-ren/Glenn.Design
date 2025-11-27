@@ -18,19 +18,28 @@ export const ProjectCard = memo(({
         <img src={imageUrl} alt={title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity" />
       </div>
-      <div className="absolute bottom-0 left-0 right-0 p-6 z-10">
-        <div className="flex items-start justify-between">
-          <div>
-            <p className="text-orange-500 text-xs uppercase tracking-wider mb-2">
-              {category}
-            </p>
-            <h3 className="text-white text-xl font-semibold">{title}</h3>
-          </div>
-          <div className="bg-white/10 backdrop-blur-sm p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
-            <ExternalLink className="w-4 h-4 text-white" aria-hidden="true" />
-          </div>
-        </div>
+      <div className="absolute bottom-0 left-0 right-0 z-10">
+
+  {/* GRADIENT BACKGROUND WRAPPER */}
+  <div className="bg-gradient-to-t from-black/100 via-black/80 to-transparent p-6 ">
+
+    <div className="flex items-start justify-between">
+      <div>
+        <p className="text-orange-500 text-xs uppercase tracking-wider mb-2">
+          {category}
+        </p>
+        <h3 className="text-white text-xl font-semibold">{title}</h3>
       </div>
+
+      <div className="bg-white/10 backdrop-blur-sm p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+        <ExternalLink className="w-4 h-4 text-white" aria-hidden="true" />
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
     </>;
   const Component = link ? motion.a : motion.article;
   const props = link ? {

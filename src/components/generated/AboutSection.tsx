@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import Profile from '../../img/profile.png'
 export const AboutSection = () => {
   return <motion.section initial={{
     opacity: 0,
@@ -54,7 +55,7 @@ export const AboutSection = () => {
           <div className="relative h-[600px] lg:h-[700px]">
             <div className="relative w-full h-full rounded-3xl overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent z-10" />
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1287&auto=format&fit=crop" alt="Glenn - Product Designer" className="w-full h-full object-cover object-center" loading="lazy" />
+              <img src={Profile} />
               <div className="absolute inset-0 rounded-3xl border border-white/10" />
             </div>
           </div>

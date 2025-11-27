@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Facebook, Linkedin, Instagram, MessageCircle, Phone } from "lucide-react";
 import { SocialIcon } from "./SocialIcon";
 import { BrandCard } from "./BrandCard";
+import Profile from '../../img/Zaballero Glenn 4.jpg'
 interface Brand {
   name: string;
   isActive: boolean;
@@ -30,7 +31,7 @@ export const HeroSection = () => {
       });
     }
   }, []);
-  return <main className="flex-1 flex flex-col justify-center relative z-10 w-full max-w-[1400px] mx-auto px-6 lg:px-12">
+  return <main className="flex-1 flex flex-col justify-center relative z-10 w-full max-w-[1400px] mx-auto px-6 lg:px-12 -mt-28">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center h-full min-h-[600px]">
         
         {/* Left Text */}
@@ -51,29 +52,37 @@ export const HeroSection = () => {
           </div>
         </motion.div>
 
-        {/* Center Image */}
-        <motion.div initial={{
-        opacity: 0,
-        scale: 0.9
-      }} animate={{
-        opacity: 1,
-        scale: 1
-      }} transition={{
-        duration: 0.8,
-        delay: 0.1
-      }} className="lg:col-span-6 order-1 lg:order-2 relative flex justify-center items-center h-[500px] lg:h-[700px]">
-          <div className="relative z-10 w-full h-full max-w-md mx-auto">
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent z-20" />
-            <img src="https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?q=80&w=1364&auto=format&fit=crop" alt="Portrait of Glenn, Product Designer" className="w-full h-full object-cover object-top rounded-t-full opacity-90" style={{
-            maskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
-            WebkitMaskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)'
-          }} loading="eager" />
-          </div>
+      {/* Center Image */}
+<motion.div
+  initial={{ opacity: 0, scale: 0.9 }}
+  animate={{ opacity: 1, scale: 1 }}
+  transition={{ duration: 0.8, delay: 0.1 }}
+  className="lg:col-span-6 order-1 lg:order-2 relative flex justify-center items-center h-[500px] lg:h-[700px]"
+>
+  <div className="relative z-10 w-full h-full max-w-md mx-auto">
+    <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent z-20" />
 
-          <h2 className="absolute bottom-20 lg:bottom-1/4 left-1/2 -translate-x-1/2 text-[18vw] lg:text-[12rem] font-bold tracking-tighter text-white leading-none z-20 mix-blend-overlay opacity-90 select-none pointer-events-none" aria-hidden="true">
-            Glenn
-          </h2>
-        </motion.div>
+    <motion.img
+  src={Profile}
+  initial={{ scale: 1.1, opacity: 0 }}
+  animate={{ scale: 1, opacity: 1 }}
+  transition={{ duration: 1.2, ease: "easeOut" }}
+  className="w-full h-full object-cover object-top rounded-t-full"
+  style={{
+    maskImage: "linear-gradient(to bottom, black 80%, transparent 100%)",
+    WebkitMaskImage: "linear-gradient(to bottom, black 80%, transparent 100%)",
+  }}
+/>
+  </div>
+
+  <h2
+    className="absolute bottom-20 lg:bottom-1/4 left-1/2 -translate-x-1/2 text-[18vw] lg:text-[16rem] font-bold tracking-tighter text-white leading-none z-20 mix-blend-overlay opacity-500 select-none pointer-events-none"
+    aria-hidden="true"
+  >
+    Glenn
+  </h2>
+</motion.div>
+
 
         {/* Right CTA */}
         <motion.nav initial={{
@@ -113,8 +122,8 @@ export const HeroSection = () => {
     }} transition={{
       duration: 0.8,
       delay: 0.4
-    }} className="w-full pb-12 mt-auto relative z-20">
-        <p className="text-center text-neutral-500 mb-8 font-light">
+    }} className="w-full pb-4  mt-auto relative z-20">
+        <p className="text-center text-neutral-500 mb-4 mt-4 font-light">
           Tools I use to craft exceptional digital experiences
         </p>
         

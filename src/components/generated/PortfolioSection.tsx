@@ -2,6 +2,9 @@ import React from "react";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { ProjectCard } from "./ProjectCard";
+import Ecom from '../../img/ecom.png'
+import Zenith from '../../img/CompanyProfile.png'
+import Clinic from '../../img/clinic.png'
 interface Project {
   title: string;
   category: string;
@@ -11,28 +14,18 @@ interface Project {
 const projects: Project[] = [{
   title: "E-Commerce Platform",
   category: "Web Design",
-  imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop",
+  imageUrl: Ecom,
   link: "https://www.figma.com/proto/Yr7ZJEEXeZELWkqZ8YHCOG/SpeedFulfill-Brand-Guidelines?node-id=51-854&p=f&t=osx0KF5Mi1JJQLPN-0&scaling=min-zoom&content-scaling=fixed&page-id=51%3A2"
 }, {
-  title: "Mobile Banking App",
+  title: "Company Landing Page",
   category: "UI/UX Design",
-  imageUrl: "https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=2074&auto=format&fit=crop"
+  imageUrl: Zenith,
+  link:"https://www.zenith-tech.dev/"
 }, {
-  title: "Brand Identity System",
-  category: "Branding",
-  imageUrl: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=2071&auto=format&fit=crop"
-}, {
-  title: "SaaS Dashboard",
-  category: "Product Design",
-  imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop"
-}, {
-  title: "Wellness & Fitness App",
-  category: "Mobile Design",
-  imageUrl: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop"
-}, {
-  title: "Creative Portfolio",
-  category: "Web Development",
-  imageUrl: "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=2070&auto=format&fit=crop"
+  title: "Patient Portal",
+  category: "Clinic Dashboard",
+  imageUrl: Clinic,
+  link:'https://patient-portal.vercel.app/'
 }];
 export const PortfolioSection = () => {
   return <motion.section initial={{
