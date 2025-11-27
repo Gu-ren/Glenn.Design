@@ -1,4 +1,3 @@
-import { SortableContainer } from "@/dnd-kit/SortableContainer";
 import React from "react";
 import { BackgroundEffects } from "./BackgroundEffects";
 import { PortfolioHeader } from "./PortfolioHeader";
@@ -11,37 +10,37 @@ import { ContactSection } from "./ContactSection";
 import { PortfolioFooter } from "./PortfolioFooter";
 import { DecorativeElements } from "./DecorativeElements";
 export const PortfolioHero = () => {
-  return <SortableContainer dndKitId="365c7ea1-37b5-4cd3-8793-fe72514e30b8" containerType="regular" prevTag="div" className="min-h-screen bg-[#050505] text-white font-sans selection:bg-orange-500 selection:text-white overflow-hidden flex flex-col relative" data-magicpath-id="0" data-magicpath-path="PortfolioHero.tsx">
+  return <div className="min-h-screen bg-[#050505] text-white font-sans selection:bg-orange-500 selection:text-white overflow-hidden flex flex-col relative">
       
       {/* Background Effects */}
-      <BackgroundEffects data-magicpath-id="1" data-magicpath-path="PortfolioHero.tsx" />
+      <BackgroundEffects />
       
       {/* Header */}
-      <PortfolioHeader data-magicpath-id="2" data-magicpath-path="PortfolioHero.tsx" />
+      <PortfolioHeader />
 
       {/* Main Hero Content */}
-      <HeroSection data-magicpath-id="3" data-magicpath-path="PortfolioHero.tsx" />
+      <HeroSection />
 
       {/* Introduction Section */}
-      <IntroductionSection data-magicpath-id="4" data-magicpath-path="PortfolioHero.tsx" />
+      <IntroductionSection />
 
       {/* Portfolio Section */}
-      <PortfolioSection data-magicpath-id="5" data-magicpath-path="PortfolioHero.tsx" />
+      <PortfolioSection />
 
       {/* About Section */}
-      <AboutSection data-magicpath-id="6" data-magicpath-path="PortfolioHero.tsx" />
+      <AboutSection />
 
       {/* Social Media Marquee Section */}
-      <SocialMarquee data-magicpath-id="7" data-magicpath-path="PortfolioHero.tsx" />
+      <SocialMarquee />
 
       {/* Contact Section */}
-      <ContactSection data-magicpath-id="8" data-magicpath-path="PortfolioHero.tsx" />
+      <ContactSection />
 
       {/* Footer */}
-      <PortfolioFooter data-magicpath-id="9" data-magicpath-path="PortfolioHero.tsx" />
+      <PortfolioFooter />
 
       {/* Decorative vertical lines */}
-      <DecorativeElements data-magicpath-id="10" data-magicpath-path="PortfolioHero.tsx" />
+      <DecorativeElements />
 
-    </SortableContainer>;
+    </div>;
 };
