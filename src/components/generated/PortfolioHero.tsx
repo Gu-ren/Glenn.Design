@@ -11,7 +11,7 @@ import { ContactSection } from "./ContactSection";
 import { PortfolioFooter } from "./PortfolioFooter";
 import { DecorativeElements } from "./DecorativeElements";
 export const PortfolioHero = () => {
-  return <SortableContainer dndKitId="2ad3c31f-07c0-4a88-bf08-989634f3127c" containerType="regular" prevTag="div" className="min-h-screen bg-[#050505] text-white font-sans selection:bg-orange-500 selection:text-white overflow-hidden flex flex-col relative" data-magicpath-id="0" data-magicpath-path="PortfolioHero.tsx">
+  return <SortableContainer dndKitId="365c7ea1-37b5-4cd3-8793-fe72514e30b8" containerType="regular" prevTag="div" className="min-h-screen bg-[#050505] text-white font-sans selection:bg-orange-500 selection:text-white overflow-hidden flex flex-col relative" data-magicpath-id="0" data-magicpath-path="PortfolioHero.tsx">
       
       {/* Background Effects */}
       <BackgroundEffects data-magicpath-id="1" data-magicpath-path="PortfolioHero.tsx" />
